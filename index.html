@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paper2Work — Paper to MS Word, Compress PDF, Merge, Split, OCR & All PDF Tools</title>
+  <meta name="description" content="Paper2Work (PaperNotes to Word) — Convert handwritten or printed exam papers and photos to editable MS Word (.docx), Compress PDF/Photo to exact KB/MB, Merge PDF, Split PDF, PDF to PowerPoint, PDF to Excel, Unlock & Protect PDF online." />
+  <meta name="keywords" content="Paper2Work, Paper to Word, Photo to MS Word, Hindi OCR to Word, Compress PDF to 30KB, Compress Photo 20KB to 50KB, Merge PDF, Split PDF, Extract PDF Pages, Remove PDF Pages, PDF to PowerPoint, PDF to Excel, PDF to JPG, Unlock PDF, Protect PDF with Password, Add Watermark PDF, Word to PDF" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Paper2Work — All-in-One Paper to MS Word & PDF Tools" />
+  <meta property="og:description" content="Convert exam papers and photos to MS Word, compress images/PDF to exact KB, merge, split, unlock, protect, and convert PDFs cleanly." />
+  <meta property="og:type" content="website" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Paper2Work",
+    "applicationCategory": "ProductivityApplication",
+    "operatingSystem": "Web",
+    "description": "Online Paper to MS Word OCR converter and complete PDF toolkit: Merge, Split, Compress to exact KB/MB, Protect, Unlock, Watermark, and Convert PDF."
+  }
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand" title="Paper2Work">
+      <svg width="158" height="38" viewBox="0 0 158 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="1" y="2" width="34" height="34" rx="9" fill="url(#p2wGrad)"/>
+        <text x="18" y="26" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="900" fill="#ffffff">P</text>
+        <text x="42" y="24" font-family="Segoe UI, sans-serif" font-size="16" font-weight="800" fill="#182230">Paper<tspan fill="#2563eb">2</tspan>Work</text>
+        <defs>
+          <linearGradient id="p2wGrad" x1="1" y1="2" x2="35" y2="36" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#2563eb"/>
+            <stop offset="1" stop-color="#1e40af"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+
+    <nav class="main-nav">
+      <button class="nav-link" data-tool="merge" type="button">MERGE PDF</button>
+      <div class="nav-dropdown">
+        <button class="nav-link" data-tool="split" type="button">SPLIT PDF ▾</button>
+        <div class="mini-menu">
+          <button type="button" class="mega-item" data-tool="split">✂ Split at Current Page</button>
+          <button type="button" class="mega-item" data-tool="extract">📑 Extract Current Page</button>
+          <button type="button" class="mega-item" data-tool="autogroup">🤖 Auto-Split Papers</button>
+        </div>
+      </div>
+      <div class="nav-dropdown">
+        <button class="nav-link" type="button">ALL PDF TOOLS ▾</button>
+        <div class="mega-menu">
+          <div class="mega-col">
+            <h4>ORGANIZE PDF</h4>
+            <button type="button" class="mega-item" data-tool="merge">📄 Merge PDF</button>
+            <button type="button" class="mega-item" data-tool="split">✂ Split PDF</button>
+            <button type="button" class="mega-item" data-tool="remove">🗑 Remove pages</button>
+            <button type="button" class="mega-item" data-tool="extract">📑 Extract pages</button>
+            <button type="button" class="mega-item" data-tool="organize">🗂 Organize PDF</button>
+            <button type="button" class="mega-item" data-tool="upload">📷 Scan to PDF</button>
+          </div>
+          <div class="mega-col">
+            <h4>OPTIMIZE PDF</h4>
+            <button type="button" class="mega-item" data-tool="compress">🗜 Compress PDF</button>
+            <button type="button" class="mega-item" data-tool="repair">🛠 Repair PDF</button>
+            <button type="button" class="mega-item" data-tool="ocr">🔍 OCR PDF</button>
+          </div>
+          <div class="mega-col">
+            <h4>CONVERT TO PDF</h4>
+            <button type="button" class="mega-item" data-tool="pdfexport">🖼 JPG to PDF</button>
+            <button type="button" class="mega-item" data-tool="pdfexport">📘 WORD to PDF</button>
+            <button type="button" class="mega-item" data-tool="pdfexport">📙 POWERPOINT to PDF</button>
+            <button type="button" class="mega-item" data-tool="pdfexport">📗 EXCEL to PDF</button>
+            <button type="button" class="mega-item" data-tool="pdfexport">🌐 HTML to PDF</button>
+          </div>
+          <div class="mega-col">
+            <h4>CONVERT FROM PDF</h4>
+            <button type="button" class="mega-item" data-tool="tojpg">🖼 PDF to JPG</button>
+            <button type="button" class="mega-item" data-tool="ocr">📘 PDF to WORD</button>
+            <button type="button" class="mega-item" data-tool="pdf2ppt">📙 PDF to POWERPOINT</button>
+            <button type="button" class="mega-item" data-tool="pdf2excel">📗 PDF to EXCEL</button>
+            <button type="button" class="mega-item" data-tool="pdf2pdfa">📄 PDF to PDF/A</button>
+          </div>
+          <div class="mega-col">
+            <h4>EDIT & SECURITY</h4>
+            <button type="button" class="mega-item" data-tool="rotate">↻ Rotate PDF</button>
+            <button type="button" class="mega-item" data-tool="pagenum">🔢 Add page numbers</button>
+            <button type="button" class="mega-item" data-tool="watermark">💧 Add watermark</button>
+            <button type="button" class="mega-item" data-tool="crop">✂ Crop PDF</button>
+            <button type="button" class="mega-item" data-tool="unlock">🔓 Unlock PDF</button>
+            <button type="button" class="mega-item" data-tool="protect">🔒 Protect PDF</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="topbar-actions">
+      <div id="syncBadge" class="badge badge-synced" title="Network Connection Status">
+        <span class="dot"></span>
+        <span id="syncText">Online</span>
+      </div>
+      <select id="uiLangSelect" class="btn btn-outline btn-sm" aria-label="Language" style="cursor:pointer;">
+        <option value="hi">🌐 हिन्दी</option>
+        <option value="en">🌐 English</option>
+      </select>
+      <button id="planBtn" class="btn btn-primary btn-sm" type="button">
+        ✨ <span id="activePlanBadge">Premium</span>
+      </button>
+      <button id="userAuthBtn" class="btn btn-outline btn-sm" type="button">
+        <span id="userAuthText">Login</span>
+      </button>
+      <button id="signUpBtn" class="btn btn-danger-solid btn-sm" type="button">
+        Sign Up
+      </button>
+    </div>
+  </header>
+
+  <!-- Dedicated Multi-Tool Workspace (for Merge, Split, Compress, Rotate, Watermark, etc.) -->
+  <section id="toolWorkspace" class="tool-workspace hidden">
+    <div class="tool-hero">
+      <button id="backToMainBtn" class="btn btn-sm btn-outline" type="button">← Back to Paper2Work</button>
+      <h2 id="toolHeroTitle">📄 Merge PDF</h2>
+      <p id="toolHeroDesc" class="hint">अपनी Photo या PDF फाइलें अपलोड करें और तुरंत प्रोसेस करें।</p>
+    </div>
+
+    <div class="tool-body">
+      <div class="tool-upload-card card">
+        <input type="file" id="toolFileInput" accept="image/*,application/pdf,.pdf,.doc,.docx,.ppt,.pptx,.xls,.xlsx,.html,.htm,.txt,.csv" multiple hidden />
+        <button id="toolPickBtn" class="btn btn-primary" type="button">+ Photo / PDF अपलोड करें</button>
+        <span id="toolFileCount" class="tag" style="margin-left:8px;">0 Files</span>
+        <div id="toolFilesList" class="tool-files-list"></div>
+        <div id="toolOptionsBox" class="tool-options-box"></div>
+        <button id="toolRunBtn" class="btn btn-convert" type="button" disabled>⚡ Process File</button>
+        <div id="toolProgressWrap" class="hidden" style="margin-top:12px;">
+          <div style="display:flex; justify-content:space-between; font-size:12px; font-weight:700; margin-bottom:4px;">
+            <span>प्रोसेसिंग हो रही है...</span>
+            <span id="toolProgressText">0%</span>
+          </div>
+          <div style="width:100%; height:10px; background:#e2e8f0; border-radius:999px; overflow:hidden;">
+            <div id="toolProgressBar" style="width:0%; height:100%; background:linear-gradient(90deg,#2563eb,#0f9d58); transition:width 0.15s ease;"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="toolResultCard" class="tool-result-card card hidden">
+        <div class="card-header">
+          <h3 id="toolResultTitle" style="margin:0; font-size:15px;">परिणाम प्रीव्यू (Review)</h3>
+        </div>
+        <div class="tool-result-stage">
+          <div id="toolResultContent" class="tool-result-content blur-locked"></div>
+          <div id="toolResultOverlay" class="preview-lock-overlay">
+            <div class="preview-lock-card">
+              <h3 style="margin:0 0 6px;">👁 Review (Locked)</h3>
+              <p class="hint" style="margin:0 0 12px;">रिजल्ट प्रीव्यू देखने और डाउनलोड करने के लिए ₹30 या ₹50 का प्लान चुनें।</p>
+              <button class="btn btn-primary" type="button">🔓 Preview / Unlock करें</button>
+            </div>
+          </div>
+        </div>
+        <div id="toolSingleDownloadWrap" style="text-align:center; margin-top:14px; display:flex; flex-direction:column; align-items:center; gap:10px;">
+          <div style="display:flex; align-items:center; justify-content:center; width:100%; max-width:340px;">
+            <input id="toolRenameInput" type="text" placeholder="फ़ाइल का नाम बदलें..." style="flex:1; padding:8px 12px; border:1px solid var(--border); border-right:none; border-radius:8px 0 0 8px; font-size:13px; text-align:center;" />
+            <span id="toolExtBadge" style="padding:8px 12px; background:#e2e8f0; border:1px solid var(--border); border-radius:0 8px 8px 0; font-size:13px; font-weight:700; color:#334155; user-select:none;">.pdf</span>
+          </div>
+          <button id="toolDownloadBtn" class="btn btn-success btn-download-now" type="button">⬇ Download Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main id="mainWorkspace" class="workspace">
+    <!-- Left Panel: Batch Upload, Slider & Controls -->
+    <section class="panel left-panel">
+      <div class="card">
+        <div class="card-header">
+          <h2>1. टारगेट फाइलें बैच (Photo + PDF)</h2>
+          <span id="targetCountBadge" class="tag">0 Files</span>
+        </div>
+        <div class="upload-actions">
+          <input type="file" id="targetInput" accept="image/*,application/pdf,.pdf" multiple hidden />
+          <button id="targetPickBtn" class="btn btn-primary" type="button">+ फोटो / PDF जोड़ें</button>
+          <button id="autoGroupBtn" class="btn btn-outline" type="button" title="अपलोड की गई फाइलों को अलग-अलग पेपर में बाँटें">🤖 Auto-Group</button>
+        </div>
+
+        <!-- Interactive Image & PDF Slider -->
+        <div id="sliderContainer" class="slider-box hidden">
+          <div class="slider-stage">
+            <button id="prevSlideBtn" class="slider-nav" type="button" aria-label="Previous">‹</button>
+            <img id="sliderImg" alt="Target page preview" />
+            <iframe id="sliderPdf" class="slider-pdf hidden" title="Target PDF preview"></iframe>
+            <button id="nextSlideBtn" class="slider-nav" type="button" aria-label="Next">›</button>
+            <span id="sliderGroupPill" class="slider-group-pill grp-1">Paper 1</span>
+            <button id="previewSlideBtn" class="btn btn-sm btn-outline" type="button" style="position:absolute; bottom:8px; right:8px; background:rgba(255,255,255,0.92);" title="बड़ा प्रीव्यू देखें">🔍 प्रीव्यू</button>
+            <button id="deleteSlideBtn" class="btn btn-sm btn-danger delete-slide-btn" type="button">🗑 हटाएँ</button>
+          </div>
+          <div class="slider-footer">
+            <span id="sliderCounter">1 / 1</span>
+            <span id="sliderFileName" class="file-name">page-1.jpg</span>
+          </div>
+          <div class="slider-group-bar">
+            <label class="group-label">
+              पेपर ग्रुप:
+              <select id="slideGroupSelect" class="group-select"></select>
+            </label>
+            <button id="splitHereBtn" class="btn btn-sm btn-outline" type="button" title="इस फोटो से नया पेपर शुरू करें">✂ यहाँ से नया पेपर</button>
+          </div>
+          <div id="thumbStrip" class="thumb-strip"></div>
+        </div>
+
+        <div id="sliderEmpty" class="empty-slider">
+          अभी कोई टारगेट इमेज नहीं है। ऊपर से 1 या अधिक फोटोस जोड़ें।
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h2>2. भाषा, फॉन्ट और कन्वर्जन</h2>
+        </div>
+        <div class="controls-grid">
+          <label class="field">
+            <span>आउटपुट भाषा (Language)</span>
+            <select id="langSelect">
+              <option value="hi">हिन्दी (Hindi)</option>
+              <option value="en">English</option>
+              <option value="hi-en">Hinglish (हिन्दी + English)</option>
+              <option value="mr">मराठी (Marathi)</option>
+              <option value="bn">বাংলা (Bengali)</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>MS Word फॉन्ट (Font)</span>
+            <select id="fontFamilySelect">
+              <option value="Nirmala UI" selected>Nirmala UI (Unicode Hindi)</option>
+              <option value="Mangal">Mangal (Hindi/Marathi)</option>
+              <option value="Kruti Dev 010">Kruti Dev 010</option>
+              <option value="Kruti Dev 014">Kruti Dev 014</option>
+              <option value="Kruti Dev 016">Kruti Dev 016</option>
+              <option value="DevLys 010">DevLys 010</option>
+              <option value="Chanakya">Chanakya</option>
+              <option value="Calibri">Calibri (English)</option>
+              <option value="Times New Roman">Times New Roman (English)</option>
+              <option value="Arial">Arial</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>फॉन्ट साइज और स्टाइल</span>
+            <div style="display:flex; gap:6px; align-items:center;">
+              <select id="fontSelect" style="flex:1;">
+                <option value="12">12 pt</option>
+                <option value="14" selected>14 pt</option>
+                <option value="16">16 pt</option>
+                <option value="18">18 pt</option>
+                <option value="20">20 pt</option>
+                <option value="22">22 pt</option>
+                <option value="24">24 pt</option>
+                <option value="custom">Custom (टाइप करें...)</option>
+              </select>
+              <input id="customFontInput" class="hidden" type="number" min="0" max="500" placeholder="Size" style="width:68px; padding:6px 8px; border-radius:8px; border:1px solid var(--primary); font-size:12px;" />
+              <button id="presetBoldBtn" class="tool-btn preset-btn" type="button" title="पूरे डॉक्यूमेंट में बोल्ड लागू करें"><b>B</b></button>
+              <button id="presetUnderlineBtn" class="tool-btn preset-btn" type="button" title="अंडरलाइन लागू करें"><u>U</u></button>
+            </div>
+          </label>
+        </div>
+
+        <button id="convertBtn" class="btn btn-convert" type="button" disabled>
+          ⚡ MS Word में बदलें (Convert to Word)
+        </button>
+        <p id="convertHint" class="hint center">कन्वर्ट करने के लिए कम से कम 1 टारगेट इमेज डालें।</p>
+      </div>
+    </section>
+
+    <!-- Right Panel: Cloud Workspace Live Document Preview -->
+    <section class="panel right-panel">
+      <div id="paperTabsBar" class="paper-tabs"></div>
+      <div class="doc-toolbar">
+        <div class="toolbar-group">
+          <span class="toolbar-title">लाइव डॉक्यूमेंट प्रीव्यू (Live Word Preview)</span>
+          <span id="wordCountBadge" class="tag">0 words</span>
+        </div>
+        <div class="toolbar-group">
+          <button class="tool-btn" data-cmd="bold" type="button" title="Bold"><b>B</b></button>
+          <button class="tool-btn" data-cmd="italic" type="button" title="Italic"><i>I</i></button>
+          <button class="tool-btn" data-cmd="underline" type="button" title="Underline"><u>U</u></button>
+          <select id="fontSizeSelect" class="tool-select" title="चुने हुए टेक्स्ट का फॉन्ट साइज">
+            <option value="">Size</option>
+            <option value="12pt">12</option>
+            <option value="14pt">14</option>
+            <option value="16pt">16</option>
+            <option value="18pt">18</option>
+            <option value="20pt">20</option>
+            <option value="22pt">22</option>
+            <option value="24pt">24</option>
+            <option value="custom">Custom...</option>
+          </select>
+          <input id="toolbarCustomSize" class="hidden" type="number" min="0" max="500" placeholder="pt" style="width:54px; height:30px; padding:0 6px; border:1px solid var(--primary); border-radius:6px; font-size:12px;" />
+          <button id="fontMinusBtn" class="tool-btn" type="button" title="छोटा करें">A-</button>
+          <button id="fontPlusBtn" class="tool-btn" type="button" title="बड़ा करें">A+</button>
+          <button class="tool-btn" data-cmd="justifyLeft" type="button" title="Left Align">⫷</button>
+          <button class="tool-btn" data-cmd="justifyCenter" type="button" title="Center Align">☰</button>
+          <button id="downloadPdfBtn" class="btn btn-outline btn-download-now" type="button" disabled>
+            🖨 Download PDF Now
+          </button>
+          <button id="downloadDocxBtn" class="btn btn-success btn-download-now" type="button" disabled>
+            ⬇ Download .DOCX Now
+          </button>
+        </div>
+      </div>
+
+      <div class="paper-canvas">
+        <div id="docPreview" class="a4-sheet" contenteditable="true" spellcheck="false">
+          <div class="placeholder-doc">
+            <h3>लाइव MS Word प्रीव्यू यहाँ दिखेगा</h3>
+            <p>बाईं तरफ से कागज़ की फोटोस अपलोड करें, भाषा और फॉन्ट चुनें, और <strong>"MS Word में बदलें"</strong> पर क्लिक करें।</p>
+            <p>कन्वर्जन के बाद आप यहाँ सीधे टेक्स्ट एडिट कर सकते हैं और <code>.docx</code> फाइल डाउनलोड कर सकते हैं।</p>
+          </div>
+        </div>
+        <div id="previewLockOverlay" class="preview-lock-overlay hidden">
+          <div class="preview-lock-card">
+            <h3 style="margin:0 0 6px;">👁 Preview (Locked)</h3>
+            <p class="hint" style="margin:0 0 12px;">साफ पेपर देखने और डाउनलोड करने के लिए ₹30 या ₹50 का प्लान चुनें।</p>
+            <button id="unlockPreviewBtn" class="btn btn-primary" type="button">🔓 Preview / Unlock करें</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Centered File Preview Modal -->
+  <div id="previewModal" class="modal-backdrop hidden">
+    <div class="modal" style="max-width:780px; max-height:90vh; display:flex; flex-direction:column; gap:10px;">
+      <div class="modal-header" style="margin-bottom:0;">
+        <h2 id="previewModalTitle">फाइल प्रीव्यू</h2>
+        <div style="display:flex; gap:6px; align-items:center;">
+          <button id="closePreviewModalBtn" class="btn btn-sm btn-outline" type="button">✕ बंद करें</button>
+        </div>
+      </div>
+      <div id="modalPreviewStage" style="flex:1; min-height:420px; max-height:74vh; background:#0f172a; border-radius:10px; overflow:auto; text-align:center; padding:12px;">
+        <img id="modalPreviewImg" alt="Full preview" style="max-width:100%; max-height:70vh; object-fit:contain; transition:width 0.15s ease;" />
+        <iframe id="modalPreviewPdf" class="hidden" style="width:100%; height:70vh; border:none; background:#fff; border-radius:6px;"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Phone / Email OTP Login Modal -->
+  <div id="loginModal" class="modal-backdrop hidden">
+    <div class="modal" style="max-width:420px;">
+      <div class="modal-header">
+        <h2>🔐 लॉगिन करें (फ़ोन नंबर या ईमेल)</h2>
+        <button id="closeLoginModalBtn" class="btn btn-sm btn-outline" type="button">✕</button>
+      </div>
+      <p class="hint" style="margin-bottom:12px;">पेपर प्रीव्यू और ₹30 / ₹50 / ₹499 प्लान से जुड़ने के लिए अपना फ़ोन नंबर या ईमेल वेरीफाई करें:</p>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <input id="authNameInput" class="hidden" type="text" placeholder="आपका पूरा नाम (Sign Up के लिए)" style="padding:9px 12px; border:1px solid var(--border); border-radius:8px; font-size:13px;" />
+        <input id="authContactInput" type="text" placeholder="फ़ोन नंबर (जैसे 9876543210) या ईमेल लिखें" style="padding:9px 12px; border:1px solid var(--border); border-radius:8px; font-size:13px;" />
+        <button id="sendOtpBtn" class="btn btn-primary" type="button" style="justify-content:center;">📩 OTP भेजें (Send OTP)</button>
+        <div id="otpVerifyBox" class="hidden" style="display:flex; flex-direction:column; gap:8px; padding-top:8px; border-top:1px solid var(--border);">
+          <p id="otpDemoHint" class="hint" style="margin:0; color:#065f46; font-weight:600;"></p>
+          <input id="otpCodeInput" type="text" maxlength="6" placeholder="6-अंक का OTP डालें" style="padding:9px 12px; border:1px solid var(--border); border-radius:8px; font-size:14px; letter-spacing:3px; text-align:center;" />
+          <button id="verifyOtpBtn" class="btn btn-success" type="button" style="justify-content:center;">✓ OTP वेरीफाई करें और आगे बढ़ें</button>
+        </div>
+        <p id="authErrorMsg" class="error-text hidden"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subscription Modal -->
+  <div id="planModal" class="modal-backdrop hidden">
+    <div class="modal">
+      <div class="modal-header">
+        <h2>प्रीमियम सब्सक्रिप्शन प्लान</h2>
+        <button id="closeModalBtn" class="btn btn-sm btn-outline" type="button">✕</button>
+      </div>
+      <p id="paywallBanner" class="hint hidden" style="background:#fef3c7; color:#92400e; padding:8px 12px; border-radius:8px; font-weight:600; margin-bottom:12px;">
+        🔒 फ़ाइल डाउनलोड करने के लिए अपना पसंदीदा प्लान चुनें:
+      </p>
+
+      <div class="plans-grid">
+        <div class="plan-card" data-plan="30">
+          <div class="plan-price">₹30<span>/माह</span></div>
+          <h3>Basic Plan</h3>
+          <ul>
+            <li>✓ 100 पेज/माह OCR</li>
+            <li>✓ हिंदी व अंग्रेज़ी MS Word</li>
+            <li>✓ PDF एक्सपोर्ट</li>
+          </ul>
+          <button class="btn btn-outline select-plan-btn" data-plan="30" type="button" style="width:100%; justify-content:center;">प्लान चुनें</button>
+        </div>
+
+        <div class="plan-card active-plan" data-plan="50">
+          <div class="plan-badge">Popular</div>
+          <div class="plan-price">₹50<span>/माह</span></div>
+          <h3>Pro Plan</h3>
+          <ul>
+            <li>✓ अनलिमिटेड बैच कन्वर्जन</li>
+            <li>✓ सभी PDF टूल्स अनलॉक</li>
+            <li>✓ Word, PDF व JPG एक्सपोर्ट</li>
+          </ul>
+          <button class="btn select-plan-btn" data-plan="50" type="button" style="width:100%; justify-content:center;">प्लान चुनें</button>
+        </div>
+
+        <div class="plan-card" data-plan="499">
+          <div class="plan-badge" style="background:#0f9d58;">Best Value</div>
+          <div class="plan-price">₹499<span>/साल</span></div>
+          <h3>Yearly Pro</h3>
+          <ul>
+            <li>✓ पूरे 12 महीने अनलिमिटेड</li>
+            <li>✓ सभी PDF व AI टूल्स</li>
+            <li>✓ ₹101 की सीधी बचत</li>
+          </ul>
+          <button class="btn btn-outline select-plan-btn" data-plan="499" type="button" style="width:100%; justify-content:center;">प्लान चुनें</button>
+        </div>
+      </div>
+
+      <div id="qrPaymentSection" class="hidden" style="border:1.5px solid var(--primary); border-radius:12px; padding:18px; min-height:310px; display:flex; flex-direction:column; justify-content:center; align-items:center; background:#f8fbff; text-align:center;">
+        <h3 id="qrPlanTitle" style="margin:0 0 10px; font-size:16px;">₹30 प्लान पेमेंट</h3>
+        <button id="generateQrBtn" class="btn btn-primary" type="button">📲 Generate Your QR</button>
+        <div id="qrDisplayBox" class="hidden" style="margin-top:12px; width:100%;">
+          <img id="qrCodeImg" alt="UPI Payment QR" style="width:190px; height:190px; border:2px solid var(--border); border-radius:10px; background:#fff; padding:6px;" />
+          <p id="qrUpiText" class="hint" style="margin:8px 0;"></p>
+          <div style="display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-top:8px;">
+            <input id="utrInput" type="text" placeholder="पेमेंट के बाद 12-अंक का UTR नंबर डालें" style="width:240px; padding:8px 10px; border:1px solid var(--border); border-radius:8px; font-size:12px;" />
+            <button id="verifyPayBtn" class="btn btn-sm btn-success" type="button">✓ पेमेंट कन्फर्म करें</button>
+          </div>
+          <p id="qrVerifyMsg" class="hint hidden"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
